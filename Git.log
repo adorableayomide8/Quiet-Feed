@@ -1,0 +1,174 @@
+2025-11-07 22:47:19.411 [info] [main] Log level: Info
+2025-11-07 22:47:19.411 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2025-11-07 22:47:19.653 [info] [main] Using git "2.51.2.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2025-11-07 22:47:19.653 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-07 22:47:19.656 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-07 22:49:55.776 [info] > git clone https://github.com/adorableayomide8/Quiet-Feed.git c:\Users\HP\OneDrive\Documents\Blackieblogger\OneDrive\Desktop\Blackieblogger16, 4a\Quiet-Feed-1 --progress [1427ms]
+2025-11-07 22:49:55.776 [info] Cloning into 'c:\Users\HP\OneDrive\Documents\Blackieblogger\OneDrive\Desktop\Blackieblogger16, 4a\Quiet-Feed-1'...
+warning: You appear to have cloned an empty repository.
+2025-11-07 22:50:03.076 [info] [main] Log level: Info
+2025-11-07 22:50:03.076 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2025-11-07 22:50:03.109 [info] [main] Using git "2.51.2.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2025-11-07 22:50:03.109 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-07 22:50:03.171 [info] > git rev-parse --show-toplevel [49ms]
+2025-11-07 22:50:03.251 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [59ms]
+2025-11-07 22:50:03.260 [info] [Model][openRepository] Opened repository (path): c:\Users\HP\OneDrive\Documents\Blackieblogger\OneDrive\Desktop\Blackieblogger16, 4a\Quiet-Feed-1
+2025-11-07 22:50:03.260 [info] [Model][openRepository] Opened repository (real path): c:\Users\HP\OneDrive\Documents\Blackieblogger\OneDrive\Desktop\Blackieblogger16, 4a\Quiet-Feed-1
+2025-11-07 22:50:03.260 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-07 22:50:03.264 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-07 22:50:03.312 [info] > git config --get commit.template [41ms]
+2025-11-07 22:50:03.318 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [42ms]
+2025-11-07 22:50:03.318 [warning] [Git][getBranch] No such branch: main
+2025-11-07 22:50:03.363 [info] > git status -z -uall [41ms]
+2025-11-07 22:50:03.365 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2025-11-07 22:50:03.438 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [58ms]
+2025-11-07 22:50:03.438 [warning] [Git][getBranch] No such branch: main
+2025-11-07 22:50:03.439 [info] > git config --get commit.template [63ms]
+2025-11-07 22:50:03.444 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-11-07 22:50:03.444 [warning] [Git][getBranch] No such branch: main
+2025-11-07 22:50:03.445 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2025-11-07 22:50:03.486 [info] > git status -z -uall [45ms]
+2025-11-07 22:50:03.487 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [43ms]
+2025-11-07 22:56:49.878 [info] > git show --textconv :README.md [70ms]
+2025-11-07 22:56:49.883 [info] > git ls-files --stage -- README.md [68ms]
+2025-11-07 22:56:49.943 [info] > git hash-object -t tree /dev/null [60ms]
+2025-11-07 22:56:49.943 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/HP/OneDrive/Documents/Blackieblogger/OneDrive/Desktop/Blackieblogger16%2C%204a/Quiet-Feed-1/README.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CHP%5C%5COneDrive%5C%5CDocuments%5C%5CBlackieblogger%5C%5COneDrive%5C%5CDesktop%5C%5CBlackieblogger16%2C%204a%5C%5CQuiet-Feed-1%5C%5CREADME.md%22%2C%22ref%22%3A%22%22%7D
+2025-11-07 22:56:49.948 [info] > git hash-object -t tree /dev/null [63ms]
+2025-11-07 22:56:49.949 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/HP/OneDrive/Documents/Blackieblogger/OneDrive/Desktop/Blackieblogger16%2C%204a/Quiet-Feed-1/README.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CHP%5C%5COneDrive%5C%5CDocuments%5C%5CBlackieblogger%5C%5COneDrive%5C%5CDesktop%5C%5CBlackieblogger16%2C%204a%5C%5CQuiet-Feed-1%5C%5CREADME.md%22%2C%22ref%22%3A%22%22%7D
+2025-11-07 22:56:50.150 [info] > git check-ignore -v -z --stdin [94ms]
+2025-11-07 22:56:50.682 [info] > git config --get commit.template [40ms]
+2025-11-07 22:56:50.686 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [39ms]
+2025-11-07 22:56:50.686 [warning] [Git][getBranch] No such branch: main
+2025-11-07 22:56:50.730 [info] > git status -z -uall [41ms]
+2025-11-07 22:56:50.734 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [42ms]
+2025-11-07 22:56:55.797 [info] > git config --get commit.template [43ms]
+2025-11-07 22:56:55.800 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [39ms]
+2025-11-07 22:56:55.800 [warning] [Git][getBranch] No such branch: main
+2025-11-07 22:56:55.842 [info] > git status -z -uall [39ms]
+2025-11-07 22:56:55.844 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [38ms]
+2025-11-08 19:31:14.368 [info] > git config --get commit.template [53ms]
+2025-11-08 19:31:14.369 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [50ms]
+2025-11-08 19:31:14.369 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:31:14.412 [info] > git status -z -uall [41ms]
+2025-11-08 19:31:14.413 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2025-11-08 19:31:19.464 [info] > git config --get commit.template [41ms]
+2025-11-08 19:31:19.466 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [40ms]
+2025-11-08 19:31:19.466 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:31:19.509 [info] > git status -z -uall [41ms]
+2025-11-08 19:31:19.511 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [40ms]
+2025-11-08 19:34:31.572 [info] > git config --get commit.template [41ms]
+2025-11-08 19:34:31.576 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [40ms]
+2025-11-08 19:34:31.576 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:34:31.618 [info] > git status -z -uall [40ms]
+2025-11-08 19:34:31.621 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [40ms]
+2025-11-08 19:34:36.676 [info] > git config --get commit.template [43ms]
+2025-11-08 19:34:36.677 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [41ms]
+2025-11-08 19:34:36.677 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:34:36.726 [info] > git status -z -uall [46ms]
+2025-11-08 19:34:36.727 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [45ms]
+2025-11-08 19:34:39.104 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [43ms]
+2025-11-08 19:34:39.104 [info] fatal: bad revision 'refs/heads/main'
+2025-11-08 19:34:39.105 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-11-08 19:37:29.624 [info] > git add -A -- . [47ms]
+2025-11-08 19:37:29.668 [info] > git config --get commit.template [40ms]
+2025-11-08 19:37:29.672 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [41ms]
+2025-11-08 19:37:29.672 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:37:29.715 [info] > git status -z -uall [40ms]
+2025-11-08 19:37:29.718 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [40ms]
+2025-11-08 19:37:29.771 [info] > git -c user.useConfigOnly=true commit --quiet [46ms]
+2025-11-08 19:37:29.771 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-11-08 19:37:29.812 [info] > git config --get-all user.name [37ms]
+2025-11-08 19:37:29.859 [info] > git config --get commit.template [43ms]
+2025-11-08 19:37:29.862 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [43ms]
+2025-11-08 19:37:29.862 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:37:29.907 [info] > git status -z -uall [42ms]
+2025-11-08 19:37:29.909 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [41ms]
+2025-11-08 19:37:30.284 [info] > git show --textconv :README.md [46ms]
+2025-11-08 19:37:30.290 [info] > git show --textconv HEAD:README.md [49ms]
+2025-11-08 19:37:30.291 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/HP/OneDrive/Documents/Blackieblogger/OneDrive/Desktop/Blackieblogger16%2C%204a/Quiet-Feed-1/README.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CHP%5C%5COneDrive%5C%5CDocuments%5C%5CBlackieblogger%5C%5COneDrive%5C%5CDesktop%5C%5CBlackieblogger16%2C%204a%5C%5CQuiet-Feed-1%5C%5CREADME.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-11-08 19:37:30.292 [info] > git ls-files --stage -- README.md [47ms]
+2025-11-08 19:37:30.296 [info] > git ls-tree -l HEAD -- README.md [46ms]
+2025-11-08 19:37:30.296 [info] fatal: Not a valid object name HEAD
+2025-11-08 19:37:30.297 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/HP/OneDrive/Documents/Blackieblogger/OneDrive/Desktop/Blackieblogger16%2C%204a/Quiet-Feed-1/README.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CHP%5C%5COneDrive%5C%5CDocuments%5C%5CBlackieblogger%5C%5COneDrive%5C%5CDesktop%5C%5CBlackieblogger16%2C%204a%5C%5CQuiet-Feed-1%5C%5CREADME.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-11-08 19:37:30.331 [info] > git cat-file -s 099e3d6b8018945fb6d48ccbb1fc18cf985b8fa9 [36ms]
+2025-11-08 19:37:36.717 [info] > git ls-files --stage -- README.md [52ms]
+2025-11-08 19:37:36.723 [info] > git config --get commit.template [54ms]
+2025-11-08 19:37:36.725 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [51ms]
+2025-11-08 19:37:36.725 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:37:36.806 [info] > git status -z -uall [78ms]
+2025-11-08 19:37:36.807 [info] > git cat-file -s 099e3d6b8018945fb6d48ccbb1fc18cf985b8fa9 [87ms]
+2025-11-08 19:37:36.824 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [93ms]
+2025-11-08 19:37:36.892 [info] > git show --textconv :README.md [50ms]
+2025-11-08 19:38:09.674 [info] > git -c user.useConfigOnly=true commit --quiet [44ms]
+2025-11-08 19:38:09.674 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-11-08 19:38:09.715 [info] > git config --get-all user.name [38ms]
+2025-11-08 19:38:09.762 [info] > git config --get commit.template [43ms]
+2025-11-08 19:38:09.763 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [43ms]
+2025-11-08 19:38:09.763 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:38:09.808 [info] > git status -z -uall [43ms]
+2025-11-08 19:38:09.809 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [40ms]
+2025-11-08 19:39:39.666 [info] > git ls-files --stage -- README.md [53ms]
+2025-11-08 19:39:39.672 [info] > git config --get commit.template [54ms]
+2025-11-08 19:39:39.675 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [54ms]
+2025-11-08 19:39:39.676 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:39:39.730 [info] > git cat-file -s 099e3d6b8018945fb6d48ccbb1fc18cf985b8fa9 [60ms]
+2025-11-08 19:39:39.742 [info] > git status -z -uall [63ms]
+2025-11-08 19:39:39.744 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [60ms]
+2025-11-08 19:39:39.780 [info] > git show --textconv :README.md [45ms]
+2025-11-08 19:45:09.001 [info] > git -c user.useConfigOnly=true commit --quiet [73ms]
+2025-11-08 19:45:09.001 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-11-08 19:45:09.081 [info] > git config --get-all user.name [76ms]
+2025-11-08 19:45:09.123 [info] > git config --get commit.template [40ms]
+2025-11-08 19:45:09.129 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [42ms]
+2025-11-08 19:45:09.129 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:45:09.175 [info] > git status -z -uall [43ms]
+2025-11-08 19:45:09.175 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [41ms]
+2025-11-08 19:45:17.880 [info] > git config --get commit.template [55ms]
+2025-11-08 19:45:17.886 [info] > git ls-files --stage -- README.md [57ms]
+2025-11-08 19:45:17.892 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [59ms]
+2025-11-08 19:45:17.892 [warning] [Git][getBranch] No such branch: main
+2025-11-08 19:45:17.938 [info] > git cat-file -s 099e3d6b8018945fb6d48ccbb1fc18cf985b8fa9 [49ms]
+2025-11-08 19:45:17.947 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [49ms]
+2025-11-08 19:45:17.949 [info] > git status -z -uall [54ms]
+2025-11-08 19:45:17.986 [info] > git show --textconv :README.md [43ms]
